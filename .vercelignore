@@ -1,0 +1,28 @@
+# Development files
+.env.local
+.env.development
+dev.db*
+
+# Logs
+logs/
+*.log
+
+# Scripts (if not needed in production)
+scripts/
+
+# Specs and documentation
+specs/
+
+# Local development
+.mastra/
+.claude/
+
+# Videos (large files)
+public/videos/*.mp4
+public/videos/*.webm
+
+# Test files
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx

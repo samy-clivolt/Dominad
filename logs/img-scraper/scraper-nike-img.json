@@ -1,0 +1,437 @@
+[
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR08872264902857719809",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T09:07:34.044Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/13999994558459357995",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/t/pegasus-premium-womens-road-running-shoes-OHKEqA2b/HQ2593-602",
+          "cta": "Shop now",
+          "body": "Electrify your run with new, vibrant colorways.",
+          "headline": "Nike Pegasus Premium"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/pegasus-premium-womens-road-running-shoes-OHKEqA2b/HQ2593-602",
+          "cta": "Shop now",
+          "body": "Electrify your run with new, vibrant colorways.",
+          "headline": "Nike Pegasus Premium"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/pegasus-premium-womens-road-running-shoes-OHKEqA2b/HQ2593-602",
+          "cta": "Shop now",
+          "body": "Electrify your run with new, vibrant colorways.",
+          "headline": "Nike Pegasus Premium",
+          "imageUrl": "https://tpc.googlesyndication.com/simgad/13898403746840254668"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR06239497504287621121",
+      "creativeRegions": [
+        "France",
+        "Germany",
+        "Italy",
+        "Mexico",
+        "Spain",
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T09:03:14.225Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17761510510981495186",
+      "regionStats": [
+        {
+          "regionCode": "DE",
+          "regionName": "Germany",
+          "firstShown": "2025-08-15",
+          "lastShown": "2025-10-17"
+        },
+        {
+          "regionCode": "ES",
+          "regionName": "Spain",
+          "firstShown": "2025-08-15",
+          "lastShown": "2025-10-06"
+        },
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-08-17",
+          "lastShown": "2025-10-16"
+        },
+        {
+          "regionCode": "IT",
+          "regionName": "Italy",
+          "firstShown": "2025-08-16",
+          "lastShown": "2025-10-16"
+        },
+        {
+          "regionCode": "MX",
+          "regionName": "Mexico",
+          "lastShown": "2025-10-17"
+        },
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/300738428907271043"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR05686874026635427841",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T08:51:40.277Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/3045221537543353039",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/w/kids-basketball-3glsmzv4dh",
+          "cta": "Shop now",
+          "body": "Level Up Their Moves",
+          "headline": "Nike Kids"
+        },
+        {
+          "clickUrl": "https://www.nike.com/w/kids-basketball-3glsmzv4dh",
+          "cta": "Shop now",
+          "body": "Level Up Their Moves",
+          "headline": "Nike Kids"
+        },
+        {
+          "clickUrl": "https://www.nike.com/w/kids-basketball-3glsmzv4dh",
+          "cta": "Shop now",
+          "body": "Level Up Their Moves",
+          "headline": "Nike Kids",
+          "imageUrl": "https://tpc.googlesyndication.com/simgad/10435597170412101544"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR11023940988694429697",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T08:54:48.762Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17082589165644465351",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-1oAwpjKI/HQ2001-400L",
+          "cta": "Shop now",
+          "body": "The 4RM matches your unstoppable energy from the first bell to after-school adventures.",
+          "headline": "Air Jordan 4RM SE"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-1oAwpjKI/HQ2001-400L",
+          "cta": "Shop now",
+          "body": "The 4RM matches your unstoppable energy from the first bell to after-school adventures.",
+          "headline": "Air Jordan 4RM SE",
+          "imageUrl": "https://tpc.googlesyndication.com/simgad/12971846013683455652"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-1oAwpjKI/HQ2001-400L",
+          "cta": "Shop now",
+          "body": "The 4RM matches your unstoppable energy from the first bell to after-school adventures.",
+          "headline": "Air Jordan 4RM SE"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR04962075669547712513",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T09:01:29.184Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/H76Aq6AmLeshwt8Kz/records/preview-AR16735076323512287233-CR04962075669547712513?signature=14gXTiNcJVshpmZiAH7Oc",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "body": "Nike",
+          "headline": "Nike Men's Vomero Plus Road Running Shoes in White, Size: 10.5 | HV8150-100",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSsw1wNY3xuUdO7LUNW9NrhhzlRUYR1SzZK7H1ycNG7tUhwt_4"
+        },
+        {
+          "body": "Nike",
+          "headline": "Nike Women's Alphafly 3 Road Racing Shoes in Red, Size: 8.5 | FD8315-600",
+          "imageUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQZq7bdz-jpHlqi50fLJ2kEYgeAqdBnL54JSOkS9rHT5gRQ6XhG"
+        },
+        {
+          "body": "Nike",
+          "headline": "Nike Men's Alphafly 3 Road Racing Shoes in White, Size: 10.5 | FD8311-101",
+          "imageUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQfVBknmMxhkI7ncPdwqduR3OajsFmIxJoZJxNgVLxc1ZSjWuu0"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR14225437373801431041",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T08:40:40.967Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/5232048344918296112",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5232048344918296112"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR16122858473821044737",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T08:35:58.748Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/2261076816792070787",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/2261076816792070787"
+        },
+        {
+          "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/6014978293148502410"
+        },
+        {
+          "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/16956201236007309595"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR08029569624775327745",
+      "creativeRegions": [
+        "Germany",
+        "Mexico",
+        "Poland",
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T10:13:08.091Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/442318538016261243",
+      "regionStats": [
+        {
+          "regionCode": "DE",
+          "regionName": "Germany",
+          "firstShown": "2024-01-29",
+          "lastShown": "2025-05-02",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          },
+          "surfaceServingStats": [
+            {
+              "surfaceCode": "SEARCH",
+              "surfaceName": "Google Search",
+              "impressions": {
+                "lowerBound": 0,
+                "upperBound": 1000
+              }
+            }
+          ]
+        },
+        {
+          "regionCode": "MX",
+          "regionName": "Mexico",
+          "lastShown": "2025-05-03"
+        },
+        {
+          "regionCode": "PL",
+          "regionName": "Poland",
+          "firstShown": "2023-11-25",
+          "lastShown": "2025-04-14",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          },
+          "surfaceServingStats": [
+            {
+              "surfaceCode": "SEARCH",
+              "surfaceName": "Google Search",
+              "impressions": {
+                "lowerBound": 0,
+                "upperBound": 1000
+              }
+            }
+          ]
+        },
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/w/blazer-shoes-9gw3azy7ok",
+          "cta": "Shop Now",
+          "body": "Nike® Blazer—crafted for style, built for legends.",
+          "headline": "Bold Looks With Nike® Blazer"
+        },
+        {
+          "clickUrl": "https://www.nike.com/w/blazer-shoes-9gw3azy7ok",
+          "cta": "Shop Now",
+          "body": "Vintage hoops style meets modern comfort. Explore the Nike® Blazer collection.",
+          "headline": "The Latest Nike® Blazers"
+        },
+        {
+          "clickUrl": "https://www.nike.com/w/blazer-shoes-9gw3azy7ok",
+          "cta": "Shop Now",
+          "body": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now.",
+          "headline": "Bold Looks With Nike® Blazer"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR18021985259972722689",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T08:27:25.351Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/13693971054129359974",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/t/structure-26-mens-road-running-shoes-M4sx9fru/HJ1102-800",
+          "cta": "Shop now",
+          "body": "A leveled-up classic, the new Nike Structure 26 supports you on every run.",
+          "headline": "Nike Structure 26"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/structure-26-mens-road-running-shoes-M4sx9fru/HJ1102-800",
+          "cta": "Shop now",
+          "body": "A leveled-up classic, the new Nike Structure 26 supports you on every run.",
+          "headline": "Nike Structure 26"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/structure-26-mens-road-running-shoes-M4sx9fru/HJ1102-800",
+          "cta": "Shop now",
+          "body": "A leveled-up classic, the new Nike Structure 26 supports you on every run.",
+          "headline": "Nike Structure 26",
+          "imageUrl": "https://tpc.googlesyndication.com/simgad/9701996089571389307"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR11681466534290522113",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T09:07:04.877Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/18312429261778677554",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-1oAwpjKI/HQ2001-400L",
+          "cta": "Shop now",
+          "body": "The 4RM matches your unstoppable energy from the first bell to after-school adventures.",
+          "headline": "Air Jordan 4RM SE"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-1oAwpjKI/HQ2001-400L",
+          "cta": "Shop now",
+          "body": "The 4RM matches your unstoppable energy from the first bell to after-school adventures.",
+          "headline": "Air Jordan 4RM SE",
+          "imageUrl": "https://tpc.googlesyndication.com/simgad/12971846013683455652"
+        },
+        {
+          "clickUrl": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-1oAwpjKI/HQ2001-400L",
+          "cta": "Shop now",
+          "body": "The 4RM matches your unstoppable energy from the first bell to after-school adventures.",
+          "headline": "Air Jordan 4RM SE"
+        }
+      ]
+    }
+  ]

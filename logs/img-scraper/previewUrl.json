@@ -1,0 +1,36 @@
+{
+    "advertiserId": "AR16735076323512287233",
+    "advertiserName": "Nike, Inc.",
+    "creativeId": "CR04962075669547712513",
+    "creativeRegions": [
+      "United States"
+    ],
+    "format": "IMAGE",
+    "lastShown": "2025-10-18T09:01:29.184Z",
+    "previewUrl": "https://api.apify.com/v2/key-value-stores/H76Aq6AmLeshwt8Kz/records/preview-AR16735076323512287233-CR04962075669547712513?signature=14gXTiNcJVshpmZiAH7Oc",
+    "regionStats": [
+      {
+        "regionCode": "US",
+        "regionName": "United States",
+        "lastShown": "2025-10-18"
+      }
+    ],
+    "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&format=IMAGE&region=US&start-date=2025-10-01&end-date=2025-10-18",
+    "variations": [
+      {
+        "body": "Nike",
+        "headline": "Nike Men's Vomero Plus Road Running Shoes in White, Size: 10.5 | HV8150-100",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSsw1wNY3xuUdO7LUNW9NrhhzlRUYR1SzZK7H1ycNG7tUhwt_4"
+      },
+      {
+        "body": "Nike",
+        "headline": "Nike Women's Alphafly 3 Road Racing Shoes in Red, Size: 8.5 | FD8315-600",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQZq7bdz-jpHlqi50fLJ2kEYgeAqdBnL54JSOkS9rHT5gRQ6XhG"
+      },
+      {
+        "body": "Nike",
+        "headline": "Nike Men's Alphafly 3 Road Racing Shoes in White, Size: 10.5 | FD8311-101",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQfVBknmMxhkI7ncPdwqduR3OajsFmIxJoZJxNgVLxc1ZSjWuu0"
+      }
+    ]
+  }

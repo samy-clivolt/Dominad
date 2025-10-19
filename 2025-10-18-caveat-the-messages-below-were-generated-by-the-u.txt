@@ -1,0 +1,71 @@
+## 1. API & Performance Considerations
+
+  - Apify Request Handling: When multiple formats are selected (e.g., TEXT + IMAGE + VIDEO), should we:
+    - Make a single API request with multiple format parameters? → YES
+    - Make separate requests for each format and combine results? → NO
+    - What's the performance/cost impact of each approach? → Make a single API request with multiple format parameters is more efficient and cost-effective.
+  - Result Limits:
+    - When scraping multiple formats, how should resultsLimit work?
+        - Total limit across all formats (e.g., 30 total = 10 text + 10 image + 10 video)? → YES
+      - Per-format limit (e.g., 30 each = up to 90 total)? → NO
+    - What's the maximum we should allow? → 30 total ads per request. default is 10.
+
+## 2. Data Storage Questions
+
+  - Base64 Image Handling: The logoUri field contains base64 image data. Should we:
+    - Store base64 directly in the database? → NO, do not use this field we don't need it
+    - Convert to file and store URL? → No, we don't need it.
+    - Use a CDN or storage service? → No, we don't need it.
+  - Multiple Variations Display:
+    - How many headline/description variations should we show in the AdCard? One of them in the AdCard but a carousel inside of the AdDetailDialog.
+    - Should we create a carousel or expandable section for multiple variations? → YES, a carousel inside of the AdDetailDialog.
+
+## 3. UX/UI Decisions
+
+  - Default Behavior: When user doesn't select any formats:
+    - Default to VIDEO only (current behavior)? -> NO, default to text ads.
+    - Default to ALL formats? -> NO, default to text ads.
+    - Force user to select at least one? -> YES, force user to select at least one format and warn the user if no formats are selected about the latency of the request.
+  - Error Handling:
+    - What if TEXT format returns 0 results but VIDEO has 50? -> Show only the video ads.
+    - Should we show partial results or warn the user? -> Show partial results.
+  - Visual Priorities: For text ads with multiple headlines:
+    - Show only the first/best performing? -> NO, show all of them.
+    - Rotate through them? -> NO, show all of them.
+    - Show count badge (e.g., "+3 more headlines")? -> NO, show all of them inside of the AdDetailDialog but only the number of variations available in the AdCard.
+
+## 4. Business Logic
+
+## 5. Technical Implementation Details
+
+  - URL Building Logic:
+  Current: platform=YOUTUBE&format=VIDEO
+
+  Question: For multiple formats, is it:
+  - format=TEXT&format=IMAGE&format=VIDEO (multiple params)?
+  - format=TEXT,IMAGE,VIDEO (comma-separated)?
+  - Separate requests needed?
+  - Platform Mapping:
+    - TEXT → Always Google Search? Yes 
+    - IMAGE → Always Display Network? Yes
+    - VIDEO → Always YouTube? Yes
+    - Or can these be mixed (e.g., TEXT ads on YouTube)? No we can't mix, we only can choose one of them or remove the input and call of them : eg : https://adstransparency.google.com/advertiser/AR16735076323512287233?region=US) -> This is for the advertiser Nike Inc in the US for all the formats
+
+## 6. Testing & Validation
+
+  - Do you have example Google Advertiser IDs that have:
+    - Primarily text ads? See ai_docs/apis/outputs/google-ads-scraper-output.json
+    - Primarily image/display ads? See ai_docs/apis/outputs/google-ads-scraper-output.json
+    - A good mix of all formats? See ai_docs/apis/outputs/google-ads-scraper-output.json
+
+  This would help ensure the implementation works correctly.
+
+## 7. Future Considerations
+
+  - Will you want to analyze different formats separately in reports? Yes but not for now
+  - Should format selection be saved as a user preference? Yes
+  - Any plans for format-specific pricing or quotas? not yet.
+
+
+
+

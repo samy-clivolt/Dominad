@@ -1,0 +1,467 @@
+[
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR17469460944525459457",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-18T10:07:19.495Z",
+      "previewUrl": null,
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {}
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR12912096555766382593",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:51:40.970Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/1517157695265581381",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Shop your style with the latest casual shoes from Nike®. Browse new styles & colors now. Shop exclusive new styles crafted with the latest Nike® technology & innovations now.",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Shop Nike® Streetwear Shoes - Shop Top Sellers & New Drops"
+        },
+        {
+          "clickUrl": "www.nike.com/shop/shoes",
+          "description": "Image from ⁩\n\n⁦Shop your style with the latest casual shoes from Nike®. Browse new styles & colors now. Shop exclusive new styles crafted with the latest Nike® technology & innovations now. Live Support Available. Styles: C1TY, Cortez, Huarache, Motiva.",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Shop Top Sellers & New Drops - Shop Nike® Streetwear Shoes"
+        },
+        {
+          "clickUrl": "www.nike.com/shop/shoes",
+          "description": "Shop your style with the latest casual shoes from Nike®. Browse new styles & colors now. Shop exclusive new styles crafted with the latest Nike® technology & innovations now. Live Support Available. Styles: C1TY, Cortez, Huarache, Motiva, Presto, Shox, VaporMax.\nNew Men's Shoes⁩\n⁦Nike® Walking Shoes⁩\n⁦New women's shoes⁩\n⁦Nike New Releases⁩\n⁦Shop Nike® Streetwear Shoes⁩\n⁦Nike Air Force 1⁩\n⁦Nike® Shoes & More⁩\n⁦See Price In Cart",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Nike® Official Site - Shop Nike® Online"
+        },
+        {
+          "address": "4401 North Interstate Highway 35 Bldg 3\nRound Rock\n78664\nUS",
+          "body": "Shop your style with the latest casual shoes from Nike®. Browse new styles & colors now.",
+          "clickUrl": "nike.com",
+          "headline": "Nike® Official Site"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR08327067475199918081",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T10:10:12.822Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/7350931994996999387",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Show Your Salute to Service with Hoodies from the Official Nike.com Store Today! Hey NFL Fans! Don't Miss Out On Military Appreciation Gear From Nike.com. Official Nike NFL Gear. Fan Gear at Nike.com. Free 60 Day Returns.",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Salute to Service Hoodies - Nike Official Site"
+        },
+        {
+          "clickUrl": "",
+          "description": "",
+          "headline": ""
+        },
+        {
+          "address": "650 5th Avenue\nNew York\n10019\nUS",
+          "body": "Show Your Salute to Service with Hoodies from the Official Nike.com Store Today!",
+          "clickUrl": "nike.com",
+          "headline": "Salute to Service Hoodies",
+          "imageUrls": [
+            "https://lh3.googleusercontent.com/p/AF1QipP_vC4vYca0gIiQQ1OSzsjCfCG1opOWzJfjd0Mg=k-no-",
+            "https://lh3.googleusercontent.com/p/AF1QipN3YpZR6_p1wjCOZOcey1nS800t8QAR5SIcz2WD=k-no-",
+            "https://lh3.googleusercontent.com/p/AF1QipMSG0wuftTDK2jKxSwn2SsdsRbnyVT9ieUN9az9=k-no-"
+          ]
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR13519642425932382209",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:58:06.649Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/5618565565348531096",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/shop/matching-sets",
+          "description": "Shop your style with the latest matching sets from Nike®. Browse new styles & colors now. Nike® offers ultimate selection of Nike® clothing, shoes & more...",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Browse Sets - Shop Nike® Apparel Sets"
+        },
+        {
+          "address": "5000 South Arizona Mills Circle\nTempe\n85282\nUS",
+          "body": "Shop your style with the latest matching sets from Nike®. Browse new styles & colors now.",
+          "clickUrl": "nike.com",
+          "headline": "Shop Clothing Made For You"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR08029569624775327745",
+      "creativeRegions": [
+        "Germany",
+        "Mexico",
+        "Poland",
+        "United States"
+      ],
+      "format": "IMAGE",
+      "lastShown": "2025-10-18T10:13:08.091Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/442318538016261243",
+      "regionStats": [
+        {
+          "regionCode": "DE",
+          "regionName": "Germany",
+          "firstShown": "2024-01-29",
+          "lastShown": "2025-05-02",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          },
+          "surfaceServingStats": [
+            {
+              "surfaceCode": "SEARCH",
+              "surfaceName": "Google Search",
+              "impressions": {
+                "lowerBound": 0,
+                "upperBound": 1000
+              }
+            }
+          ]
+        },
+        {
+          "regionCode": "MX",
+          "regionName": "Mexico",
+          "lastShown": "2025-05-03"
+        },
+        {
+          "regionCode": "PL",
+          "regionName": "Poland",
+          "firstShown": "2023-11-25",
+          "lastShown": "2025-04-14",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          },
+          "surfaceServingStats": [
+            {
+              "surfaceCode": "SEARCH",
+              "surfaceName": "Google Search",
+              "impressions": {
+                "lowerBound": 0,
+                "upperBound": 1000
+              }
+            }
+          ]
+        },
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "https://www.nike.com/w/blazer-shoes-9gw3azy7ok",
+          "cta": "Shop Now",
+          "body": "Nike® Blazer—crafted for style, built for legends.",
+          "headline": "Bold Looks With Nike® Blazer"
+        },
+        {
+          "clickUrl": "https://www.nike.com/w/blazer-shoes-9gw3azy7ok",
+          "cta": "Shop Now",
+          "body": "Vintage hoops style meets modern comfort. Explore the Nike® Blazer collection.",
+          "headline": "The Latest Nike® Blazers"
+        },
+        {
+          "clickUrl": "https://www.nike.com/w/blazer-shoes-9gw3azy7ok",
+          "cta": "Shop Now",
+          "body": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now.",
+          "headline": "Bold Looks With Nike® Blazer"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR03708909800050917377",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:51:57.750Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17929584232906155826",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Shop New Nike Markdowns With 1,200+ Items Match Your Style And Complete Your Look. Gear Up For Sport And Style With Nike Products Designed For Performance And Comfort. Live Support Available.",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Air Force 1 Sale. Nike.com"
+        },
+        {
+          "clickUrl": "http://www.nike.com/",
+          "description": "Shop New Nike Markdowns With 1,200+ Items Match Your Style And Complete Your Look. Gear Up For Sport And Style With Nike Products Designed For Performance And Comfort.",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Sale Air Max 90 Shoes. Nike.com"
+        },
+        {
+          "address": "5220 Fashion Outlets Way Ste 1125\nRosemont\n60018\nUS",
+          "body": "Shop New Nike Markdowns With 1,200+ Items Match Your Style And Complete Your Look.",
+          "clickUrl": "<dynamically generated based on landing page content>",
+          "headline": "<dynamically generated based on landing page content>"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR13166284986770259969",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:54:55.431Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/11412259106712072198",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/shop/socks",
+          "description": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now. Comfortable, breathable, and performance...",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Nike® Official Site - Shop Nike® Socks"
+        },
+        {
+          "clickUrl": "www.nike.com/shop/socks",
+          "description": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now. Comfortable...",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Shop Nike® Socks - Nike® Apparel & More"
+        },
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now. Comfortable, breathable, and performance focused. Nike® socks have you covered.",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Shop Nike® Socks - Elevate Your Game With Nike®"
+        },
+        {
+          "clickUrl": "",
+          "description": "",
+          "headline": ""
+        },
+        {
+          "address": "25620 The Old Road Suite P\nStevenson Ranch\n91381\nUS",
+          "body": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now.",
+          "clickUrl": "nike.com",
+          "headline": "Free Shipping On Orders $75+"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR16200031184929947649",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:53:15.674Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/1731919913559989528",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/shop/mens-clothing",
+          "description": "Nike® offers the ultimate selection of clothing, shoes & more. Shop Nike® Men's apparel.",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBEQACEQEDEQH/xAAYAAEBAQEBAAAAAAAAAAAAAAAABQcGA//EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDccBgMBgSZddrLxNX0CNla29Z7Ug3/AEjBCj7JPRTywKFu3WpQNPdsRV4V82kmcIo+ScDnV480W1aapohs61ZXbvJp0JkVd/7Idox9tgXKUl+Yd+3XhrL7RiTxG25nYAHkO984GV9oPZhxHrXGknEHD+rQV2lVNjJNJE8DKgX8SoPkQN/b1OBR0TsepeOl3jDVLmvW19FllYRjqSzdQOWBpFKlV0+slajWhrV0GyxQoEVfgDA98BgMBgMD/9k=",
+          "headline": "Shop Nike® Clothing & Apparel - Nike® Official Site"
+        },
+        {
+          "clickUrl": "www.nike.com/shop/mens-clothing",
+          "description": "Nike® offers the ultimate selection of clothing, shoes & more. Shop Nike® Men's apparel. Gear up & take on any activity...",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Shop Nike® Clothing & Apparel - Comfort & Style With Nike®"
+        },
+        {
+          "clickUrl": "www.nike.com/shop/mens-clothing",
+          "description": "Nike® offers the ultimate selection of clothing, shoes & more. Shop Nike® Men's apparel.",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBEQACEQEDEQH/xAAYAAEBAQEBAAAAAAAAAAAAAAAABQcGA//EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDccBgMBgSZddrLxNX0CNla29Z7Ug3/AEjBCj7JPRTywKFu3WpQNPdsRV4V82kmcIo+ScDnV480W1aapohs61ZXbvJp0JkVd/7Idox9tgXKUl+Yd+3XhrL7RiTxG25nYAHkO984GV9oPZhxHrXGknEHD+rQV2lVNjJNJE8DKgX8SoPkQN/b1OBR0TsepeOl3jDVLmvW19FllYRjqSzdQOWBpFKlV0+slajWhrV0GyxQoEVfgDA98BgMBgMD/9k=",
+          "headline": "Shop Nike® Clothing & Apparel - Free Shipping On Orders $75+"
+        },
+        {
+          "clickUrl": "",
+          "description": "",
+          "headline": ""
+        },
+        {
+          "address": "2155 W 22nd St\nOak Brook\n60523\nUS",
+          "body": "Shop exclusive new styles crafted with the latest Nike® technology & innovations now.",
+          "clickUrl": "nike.com",
+          "headline": "Nike® Official Site"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR07879033598030905345",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:43:07.231Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17920300551510156406",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Nike Air Force Shoes. Classic Construction, Tough Nature & Built To Last. Gear Up For Sport And Style With Nike Products...",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Mens Air Force 1 Shoes. Nike.com"
+        },
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Nike Air Force Shoes. Classic Construction, Tough Nature & Built To Last. Gear Up For Sport And Style With Nike...",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Mens Black Air Force 1 Shoes. Nike.com"
+        },
+        {
+          "clickUrl": "http://www.nike.com/",
+          "description": "Nike Air Force Shoes. Classic Construction, Tough Nature & Built To Last. Gear Up For Sport And Style With Nike Products Designed For Performance And Comfort.",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Mens Air Force 1 Shoes. Nike.com"
+        },
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Nike Air Force Shoes. Classic Construction, Tough Nature & Built To Last.\nAir Force 1 High⁩\n⁦Nike New Releases⁩\n⁦See Price In Cart⁩\n⁦Nike Membership⁩\n⁦Nike Best Sellers⁩\n⁦Price In Cart Shoes⁩\n⁦Nike Fleece Shorts",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Mens Black Air Force 1 High Top Shoes. Nike.com"
+        },
+        {
+          "address": "5220 Fashion Outlets Way Ste 1125\nRosemont\n60018\nUS",
+          "body": "Nike Air Force Shoes. Classic Construction, Tough Nature & Built To Last.",
+          "clickUrl": "<dynamically generated based on landing page content>",
+          "headline": "<dynamically generated based on landing page content>"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR16735076323512287233",
+      "advertiserName": "Nike, Inc.",
+      "creativeId": "CR04870637843040436225",
+      "creativeRegions": [
+        "United States"
+      ],
+      "format": "TEXT",
+      "lastShown": "2025-10-18T09:48:56.243Z",
+      "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/14962443928844333354",
+      "regionStats": [
+        {
+          "regionCode": "US",
+          "regionName": "United States",
+          "lastShown": "2025-10-18"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US",
+      "variations": [
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Mens Sale Air Max Shoes. Nike.com"
+        },
+        {
+          "clickUrl": "www.nike.com/",
+          "description": "Shop The Latest Markdowns On Nike Men's Styles Designed For Performance. Available Now. Shop The...",
+          "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADjUlEQVRYhb2XzU9jVRiHn9OWK18DFE0giojtBNKxRhPkI5DUoRAyQeymLEYTVy5c+A+QDGsWrmbjxsQYF26IG6NjZBYmmshXAQ0IqQECCiU0TCVSCJC0/bm4U1MIdIpAn+W5957nd997cu57DAUgyQE0Am8DQeAN4CWgBjDAPrAD/A78BPwIrBhjUoXMn09sJPklfSIpKulEzyYlaUPSZ5K6JLn+r/x5SQ8kbRYgvYgnkh5Karys/DVJ30tKX0Gey4ykQKHyNknz1yTOZUPSYCFvfhPyLH9KCub75o9uUJ7lV0m3zwvwQFKmCAEk6XNJVq78dUl/FUkuSfuS7gE4nmb4AHi5oFV6PdwCPpRU6pD0KvBuEeVZ7gJtDiAAeM5eTafTpFJX20mznJyckEgkODg4yB1+AXjHBfQAVu6VdDrNxMQEfr8ft9t9aWEmkyGRSLCyssLm5iZlZWW0tLTQ1NR09ta7LuDNs6Pj4+NEIhG6u7sLliaTSdbX15mbm2N+fp7Dw0P8fj89PT34fD5KS0vPe+yOC3gxd2Rra4vR0VGCwSAOh+O8hwA4Pj4mFouxuLjI1NQUs7OzxONxPB4PoVCI/v5+GhoaMMbky33LBZyq8djYGAsLC1RVVbGzs0N9fT0AqVSKeDxONBplZmaGSCTC8vIyu7u71NbWEgwGGR4eprOzk8rKysLKBhhJKcAJdhmHhoaYnJykpKSE9vZ2urq6yGQyrK2tsbS0RCwWI5lMYlkWPp+PUChEKBSiubkZl+vyf14jKQHUAmxvbzMwMMDGxgbGGDKZDJIAe2EBuN1uOjo6CIfDBINB6urqLi3NxQXEswGqq6vxer2srq7idDr/u8npdNLY2EhfXx/hcJjW1lbKy8uvJH7KkQu7jfIBVFRUMDIygmVZRKNRLMvC4/EQCATo7e3F6/WeCnYNrBhJHwMPsathxzo6Ym9vD5fLRU1NDZZlXTzF1fjUSLoDPAKabspyAfvAfQfwB/C4yHKAaeAXhzEmDXwJPCmi/AT4whizn93qpoGvihjgB+DbUyOSXpE0XYRmZF1S27mxJAVkd683xd+S3s9bG0mDsrvX62ZP0keyj3n5kRSU9Ns1yjckvVeQPCfEbdnda/IK4mNJ30h6q2DxmRDPSbon6WvZ57xC+UfSY0n3JeX9N+ftFnKClAGtwCB2C+fD7mxzOQJWgZ+B74AJY8z+s+b+F1Wz/4LgQEFsAAAAAElFTkSuQmCC",
+          "headline": "Men's Sweatpants & Joggers Sale. Nike.com"
+        },
+        {
+          "clickUrl": "http://www.nike.com/",
+          "description": "Shop The Latest Markdowns On Nike Men's Styles Designed For Performance. Available Now. Shop The Official Nike Store For Nike Shoes, Styles & Gear.",
+          "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABQcDBv/EACgQAAICAQIDCAMAAAAAAAAAAAECAwQABREGYZEHEhMhMUFxgSIyUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC44Ypl12svE1fQI2Vrj1ntyDf9IwQo+yT0U8sYW7dalA09yxFXhXzaSZwij5JwNsM5deO9FtWWqaIbOtWV27yadCZFXf8Ash2jH2wx5SkvzDv268NZfaMSeI23M7AA8h3vnAlfaD2YcR61xpJxBw9q0FdpVTYyTSRPAyoF/EqD5EDf29TjHROx6l46XeMNUua9bX0WaVhGOpLN1A5ZT8MDClTq6fWStRrQ1oEGyxQoEVfgDN8MMD//2Q==",
+          "headline": "Men's Nike Shorts Sale"
+        },
+        {
+          "address": "700 Southwest 5th Avenue #2005\nPortland\n97204\nUS",
+          "body": "Shop The Latest Markdowns On Nike Men's Styles Designed For Performance. Available Now.",
+          "clickUrl": "<dynamically generated based on landing page content>",
+          "headline": "<dynamically generated based on landing page content>"
+        }
+      ]
+    }
+  ]

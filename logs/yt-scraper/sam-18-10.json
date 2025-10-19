@@ -1,0 +1,60 @@
+GET /api/youtube/thumbnail?videoId=6X13Gm2HUJQ 200 in 452ms
+{"level":"info","time":"2025-10-18T06:39:54.223Z","pid":11438,"hostname":"mac","environment":"development","msg":"GET /api/analyze-landing-page - Fetching analysis for ad ID: CR11715795692491374593"}
+{"level":"info","time":"2025-10-18T06:39:54.223Z","pid":11438,"hostname":"mac","environment":"development","msg":"Fetching landing page analysis for ad ID: CR11715795692491374593"}
+ ✓ Compiled /api/analyze-video-ad in 744ms
+{"level":"info","time":"2025-10-18T06:39:54.397Z","pid":11438,"hostname":"mac","environment":"development","msg":"No landing page analysis found for ad ID: CR11715795692491374593"}
+ GET /api/analyze-landing-page?adId=CR11715795692491374593&competitorId=6 404 in 702ms
+{"level":"info","time":"2025-10-18T06:39:54.545Z","pid":11438,"hostname":"mac","environment":"development","msg":"GET /api/analyze-video-ad - Fetching analysis for ad ID: CR11715795692491374593"}
+{"level":"info","time":"2025-10-18T06:39:54.545Z","pid":11438,"hostname":"mac","environment":"development","msg":"Fetching video analysis for ad ID: CR11715795692491374593"}
+{"level":"info","time":"2025-10-18T06:39:54.717Z","pid":11438,"hostname":"mac","environment":"development","msg":"No video analysis found for ad ID: CR11715795692491374593"}
+ GET /api/analyze-video-ad?adId=CR11715795692491374593&competitorId=6 404 in 1195ms
+{"level":"info","time":"2025-10-18T06:39:54.774Z","pid":11438,"hostname":"mac","body":{"adId":"CR11715795692491374593","landingPageUrl":"http://www.legalplace.fr/creation/landing/creation-entreprise-ads/?utm_source=google&utm_medium=cpc&utm_campaign=crea_demand_genutm_content=creation_entreprise_video={keyword}","competitorId":"6"},"environment":"development","msg":"POST /api/analyze-landing-page - Starting landing page analysis"}
+{"level":"info","time":"2025-10-18T06:39:54.774Z","pid":11438,"hostname":"mac","environment":"development","msg":"Fetching landing page analysis for ad ID: CR11715795692491374593"}
+{"level":"info","time":"2025-10-18T06:39:54.945Z","pid":11438,"hostname":"mac","environment":"development","msg":"No landing page analysis found for ad ID: CR11715795692491374593"}
+Scraping http://www.legalplace.fr/creation/landing/creation-entreprise-ads/?utm_source=google&utm_medium=cpc&utm_campaign=crea_demand_genutm_content=creation_entreprise_video={keyword} with structured extraction...
+{"level":"info","time":"2025-10-18T06:39:54.945Z","pid":11438,"hostname":"mac","environment":"development","msg":"Calling firecrawl-scrape-with-schema tool for URL: http://www.legalplace.fr/creation/landing/creation-entreprise-ads/?utm_source=google&utm_medium=cpc&utm_campaign=crea_demand_genutm_content=creation_entreprise_video={keyword}"}
+{"level":"info","time":"2025-10-18T06:39:55.107Z","pid":11438,"hostname":"mac","body":{"adId":"CR11715795692491374593","videoUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","competitorId":"6"},"environment":"development","msg":"POST /api/analyze-video-ad - Starting video analysis"}
+{"level":"info","time":"2025-10-18T06:39:55.108Z","pid":11438,"hostname":"mac","environment":"development","msg":"Fetching video analysis for ad ID: CR11715795692491374593"}
+{"level":"info","time":"2025-10-18T06:39:55.278Z","pid":11438,"hostname":"mac","environment":"development","msg":"No video analysis found for ad ID: CR11715795692491374593"}
+Analyzing YouTube video: https://www.youtube.com/watch?v=6X13Gm2HUJQ
+Downloading YouTube video using JavaScript downloader (works in serverless)...
+{"level":"info","time":"2025-10-18T06:39:55.279Z","pid":11438,"hostname":"mac","environment":"development","msg":"Calling video-analysis-advanced tool for video: https://www.youtube.com/watch?v=6X13Gm2HUJQ"}
+{"level":"info","time":"2025-10-18T06:39:55.366Z","pid":11438,"hostname":"mac","youtubeUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","creativeId":"youtube-video-1760769595365","outputPath":"/Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4","publicUrl":"/videos/youtube-video-1760769595365.mp4","maxRetries":2,"environment":"development","msg":"Starting video download"}
+{"level":"info","time":"2025-10-18T06:39:55.367Z","pid":11438,"hostname":"mac","outputDir":"/Users/samy/Documents/GitHub/dominad/public/videos","isServerless":false,"isTemp":false,"environment":"development","msg":"Output directory ensured"}
+{"level":"info","time":"2025-10-18T06:39:55.748Z","pid":11438,"hostname":"mac","isServerless":false,"ytDlpAvailable":true,"outputPath":"/Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4","outputDir":"/Users/samy/Documents/GitHub/dominad/public/videos","env":{"NODE_ENV":"development"},"environment":"development","msg":"YouTube download strategy selection"}
+{"level":"info","time":"2025-10-18T06:39:55.749Z","pid":11438,"hostname":"mac","youtubeUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","outputPath":"/Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4","isServerless":false,"environment":"development","msg":"Downloading with @distube/ytdl-core"}
+WARNING: Could not parse decipher function.
+Stream URLs will be missing.
+Please report this issue by uploading the "1760769596962-player-script.js" file on https://github.com/distubejs/ytdl-core/issues/144.
+WARNING: Could not parse n transform function.
+Please report this issue by uploading the "1760769596980-player-script.js" file on https://github.com/distubejs/ytdl-core/issues/144.
+{"level":"info","time":"2025-10-18T06:39:57.020Z","pid":11438,"hostname":"mac","quality":"360p","container":"mp4","hasVideo":true,"hasAudio":true,"environment":"development","msg":"Selected format"}
+{"level":"error","time":"2025-10-18T06:39:58.020Z","pid":11438,"hostname":"mac","error":{"type":"MinigetError","message":"Status code: 403","stack":"Error: Status code: 403\n    at ClientRequest.<anonymous> (/Users/samy/Documents/GitHub/dominad/.next/server/chunks/node_modules__pnpm_f4439c3a._.js:5189:27)\n    at Object.onceWrapper (node:events:634:26)\n    at ClientRequest.emit (node:events:519:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:716:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:117:17)\n    at TLSSocket.socketOnData (node:_http_client:558:22)\n    at TLSSocket.emit (node:events:519:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at TLSWrap.onStreamRead (node:internal/stream_base_commons:189:23)\n    at TLSWrap.callbackTrampoline (node:internal/async_hooks:130:17)","statusCode":403},"errorMessage":"Status code: 403","youtubeUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","environment":"development","errorStack":"Error: Status code: 403\n    at ClientRequest.<anonymous> (/Users/samy/Documents/GitHub/dominad/.next/server/chunks/node_modules__pnpm_f4439c3a._.js:5189:27)\n    at Object.onceWrapper (node:events:634:26)\n    at ClientRequest.emit (node:events:519:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:716:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:117:17)\n    at TLSSocket.socketOnData (node:_http_client:558:22)\n    at TLSSocket.emit (node:events:519:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)\n    at TLSWrap.onStreamRead (node:internal/stream_base_commons:189:23)\n    at TLSWrap.callbackTrampoline (node:internal/async_hooks:130:17)","errorName":"Error","msg":"Video stream error"}
+{"level":"warn","time":"2025-10-18T06:39:58.020Z","pid":11438,"hostname":"mac","environment":"development","msg":"@distube/ytdl-core failed, trying local yt-dlp binary"}
+{"level":"info","time":"2025-10-18T06:39:58.021Z","pid":11438,"hostname":"mac","youtubeUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","outputPath":"/Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4","environment":"development","msg":"Downloading with yt-dlp"}
+{"level":"info","time":"2025-10-18T06:40:00.501Z","pid":11438,"hostname":"mac","outputPath":"/Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4","environment":"development","msg":"Video downloaded successfully with yt-dlp"}
+Video downloaded successfully to: /Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4
+Public URL/path: /videos/youtube-video-1760769595365.mp4
+Uploading video to Gemini...
+{"level":"info","time":"2025-10-18T06:40:00.501Z","pid":11438,"hostname":"mac","youtubeUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","creativeId":"youtube-video-1760769595365","outputPath":"/Users/samy/Documents/GitHub/dominad/public/videos/youtube-video-1760769595365.mp4","publicUrl":"/videos/youtube-video-1760769595365.mp4","strategy":"yt-dlp","environment":"development","msg":"Video downloaded successfully"}
+Video analysis error: SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at async execute (src/mastra/tools/video-analysis-advanced.ts:370:22)
+    at async POST (src/app/api/analyze-video-ad/route.ts:49:20)
+  368 |       // Upload the video using the correct API
+  369 |       console.log('Uploading video to Gemini...');
+> 370 |       uploadedFile = await ai.files.upload({
+      |                      ^
+  371 |         file: videoPath,
+  372 |         config: { mimeType },
+  373 |       });
+{"level":"info","time":"2025-10-18T06:40:00.942Z","pid":11438,"hostname":"mac","success":false,"environment":"development","msg":"Video analysis tool result:"}
+ POST /api/analyze-video-ad 500 in 6084ms
+{"level":"error","time":"2025-10-18T06:40:00.942Z","pid":11438,"hostname":"mac","error":"Unexpected end of JSON input","errorMessage":"Unexpected end of JSON input","videoUrl":"https://www.youtube.com/watch?v=6X13Gm2HUJQ","isServerless":false,"platform":"local","env":{"NODE_ENV":"development"},"environment":"development","msg":"Video analysis failed"}
+Successfully extracted structured data from http://www.legalplace.fr/creation/landing/creation-entreprise-ads/?utm_source=google&utm_medium=cpc&utm_campaign=crea_demand_genutm_content=creation_entreprise_video={keyword}
+{"level":"info","time":"2025-10-18T06:40:09.618Z","pid":11438,"hostname":"mac","success":true,"environment":"development","msg":"Landing page analysis tool result:"}
+{"level":"info","time":"2025-10-18T06:40:09.618Z","pid":11438,"hostname":"mac","hasPromotions":false,"promotionsCount":0,"valuePropositionHeadline":"Créez votre entreprise ultra rapidement dès 0€!","uspCount":3,"productsCount":6,"hasTestimonials":true,"ctaCount":4,"hasContactInfo":true,"environment":"development","msg":"Landing page analysis metrics:"}
+{"level":"info","time":"2025-10-18T06:40:09.619Z","pid":11438,"hostname":"mac","adId":"CR11715795692491374593","competitorId":"6","environment":"development","msg":"Creating landing page analysis insight"}
+{"level":"info","time":"2025-10-18T06:40:09.803Z","pid":11438,"hostname":"mac","environment":"development","msg":"Landing page analysis insight created with ID: Udimyuk0OfaacttvwzBNM"}
+ POST /api/analyze-landing-page 200 in 15260ms
+{"level":"info","time":"2025-10-18T06:40:09.803Z","pid":11438,"hostname":"mac","environment":"development","msg":"Landing page analysis completed and stored for ad ID: CR11715795692491374593"}

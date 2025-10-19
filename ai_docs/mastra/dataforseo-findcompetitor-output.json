@@ -1,0 +1,118 @@
+{
+  "id": "10191442-1174-0139-0000-5aae5f80d216",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "2.2165 sec.",
+  "cost": 0.002,
+  "result_count": 1,
+  "path": [
+    "v3",
+    "serp",
+    "google",
+    "ads_advertisers",
+    "task_get",
+    "advanced",
+    "10191442-1174-0139-0000-5aae5f80d216"
+  ],
+  "data": {
+    "api": "serp",
+    "function": "task_get",
+    "se": "google",
+    "se_type": "ads_advertisers",
+    "keyword": "fashion brand",
+    "location_code": 2840,
+    "language_code": "en",
+    "postback_data": "advanced",
+    "device": "desktop",
+    "os": "windows"
+  },
+  "result": [
+    {
+      "keyword": "fashion brand",
+      "type": "ads_advertisers",
+      "se_domain": "adstransparency.google.com",
+      "location_code": 2840,
+      "language_code": "en",
+      "check_url": "https://adstransparency.google.com/?region=US",
+      "datetime": "2025-10-19 11:42:02 +00:00",
+      "spell": null,
+      "refinement_chips": null,
+      "item_types": [
+        "ads_advertiser",
+        "ads_domain"
+      ],
+      "se_results_count": 0,
+      "items_count": 8,
+      "items": [
+        {
+          "type": "ads_advertiser",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "title": "Centric Brands Fashion",
+          "advertiser_id": "AR16812625119137497089",
+          "location": "US",
+          "verified": true,
+          "approx_ads_count": 200
+        },
+        {
+          "type": "ads_advertiser",
+          "rank_group": 2,
+          "rank_absolute": 2,
+          "title": "LA FASHION BRANDS GROUP INC",
+          "advertiser_id": "AR01897767429002493953",
+          "location": "US",
+          "verified": true,
+          "approx_ads_count": 19
+        },
+        {
+          "type": "ads_advertiser",
+          "rank_group": 3,
+          "rank_absolute": 3,
+          "title": "Secret Success Fashion Brand LLC",
+          "advertiser_id": "AR00192249367598465025",
+          "location": "US",
+          "verified": true,
+          "approx_ads_count": 4
+        },
+        {
+          "type": "ads_advertiser",
+          "rank_group": 4,
+          "rank_absolute": 4,
+          "title": "FASHION BRANDS S.A.R.L.",
+          "advertiser_id": "AR06329365365629386753",
+          "location": "LU",
+          "verified": true,
+          "approx_ads_count": 2
+        },
+        {
+          "type": "ads_advertiser",
+          "rank_group": 5,
+          "rank_absolute": 5,
+          "title": "LUAU FASHION BRANDS S.L.",
+          "advertiser_id": "AR17757955237827575809",
+          "location": "ES",
+          "verified": true,
+          "approx_ads_count": 2
+        },
+        {
+          "type": "ads_domain",
+          "rank_group": 1,
+          "rank_absolute": 6,
+          "domain": "vivofashionbrands.com"
+        },
+        {
+          "type": "ads_domain",
+          "rank_group": 2,
+          "rank_absolute": 7,
+          "domain": "fashionbrandcompany.com"
+        },
+        {
+          "type": "ads_domain",
+          "rank_group": 3,
+          "rank_absolute": 8,
+          "domain": "fashionbrandadvisor.com"
+        }
+      ]
+    }
+  ]
+}

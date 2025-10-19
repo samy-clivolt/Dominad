@@ -1,0 +1,466 @@
+[
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR16476920562497617921",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T17:15:14.358Z",
+      "previewUrl": "https://i.ytimg.com/vi/nO4sr-CcZdo/hqdefault.jpg",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2024-06-12",
+          "lastShown": "2025-10-10",
+          "impressions": {
+            "lowerBound": 8000,
+            "upperBound": 9000
+          },
+          "surfaceServingStats": [
+            {
+              "surfaceCode": "YOUTUBE",
+              "surfaceName": "YouTube",
+              "impressions": {
+                "lowerBound": 8000,
+                "upperBound": 9000
+              }
+            }
+          ]
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C5w5Q5BfkV_L3FpCUpgOo0qKgD97avuJG_ZHMuaUDwI23ARABIIjJgx1gye7thsijoBmIAQGgAbOkitQDyAEJqAMByANAqgRhT9Cb8XlvI9rmDHvtDOztiYG03MpbRGP3EgsUDxPAwsIT1UNsJRaVe70al7Iq7y1yNtj4DB8p8TGjMD3MskAVls917cFmLJoAeIGyeU8mKMCoZA-0-aa3n56SZy8NtPB-YYgGAaAGLoAHtdv1K6gHgcYbqAemvhvYBwDSCAUIgAEQAQ&num=1&cid=CAASEuRoMfoJsHkc87HBzkJy9UE8xQ&sig=AOD64_0VVhsN3gbJxkywA3rOj9rzgkuhCg&client=ca-mongoogle&preview&adurl=",
+          "headline": "Créer sa Société en ligne",
+          "videoUrl": "https://www.youtube.com/watch?v=nO4sr-CcZdo"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR04036551672284053505",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T21:28:54.549Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR04036551672284053505?signature=1bB3nu0DGjpM7ZKpqqOi1",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Notre app est toujours dans votre poche. Nos experts-comptables vous répondent 5j sur 7.",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Notre app est toujours dans votre poche. Nos experts-comptables vous répondent 5j sur 7.",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR15747881028284317697",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T21:47:15.417Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR15747881028284317697?signature=q1MUtTG3sevJNm0ODk9J",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "cta": "En savoir plus",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR03608384252242034689",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-11T09:00:56.990Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR03608384252242034689?signature=1sP5DV7UMOrJxVfbkPZl3",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-11"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "cta": "En savoir plus",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR09362445259742642177",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T21:34:17.621Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR09362445259742642177?signature=y5wu7L2pmhl7KovOnx0Q",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Notre app est toujours dans votre poche. Nos experts-comptables vous répondent 5j sur 7.",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR16024975550669914113",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T14:36:13.562Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR16024975550669914113?signature=1PnVHauFKr6qZSig15jxy",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Faites simple pour votre PME : une app, un expert-comptable, pas besoin de plus.",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Gagnez du temps, évitez la galère administrative, concentrez-vous sur l'essentiel - Dougs.",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "cta": "En savoir plus",
+          "description": "Gagnez du temps, évitez la galère administrative, concentrez-vous sur l'essentiel - Dougs.",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR16595252649578725377",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T13:10:27.490Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR16595252649578725377?signature=AppuEguJ4Wpvr7Eaq6wN",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable/",
+          "description": "Notre app est toujours dans votre poche. Nos experts-comptables vous répondent 5j sur 7.",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable/",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR02650305004170117121",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T13:40:15.725Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR02650305004170117121?signature=1D122N22VLxsI0Lgp3mN8",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Juristes et experts-comptables",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR05662087254974136321",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T13:34:02.754Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR05662087254974136321?signature=1AlmRgzPzhBdqeVLYt2jh",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre bilan comptable attesté",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Dougs comptabilité en ligne",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=cujVk2dDxuE"
+        }
+      ]
+    },
+    {
+      "advertiserId": "AR06475486664209727489",
+      "advertiserName": "Dougs",
+      "creativeId": "CR17319487764655243265",
+      "creativeRegions": [
+        "France"
+      ],
+      "format": "VIDEO",
+      "lastShown": "2025-10-10T13:30:23.781Z",
+      "previewUrl": "https://api.apify.com/v2/key-value-stores/jzWhJBKNc5aq4owvB/records/preview-AR06475486664209727489-CR17319487764655243265?signature=TesyQDhflJahEfJqsf4n",
+      "regionStats": [
+        {
+          "regionCode": "FR",
+          "regionName": "France",
+          "firstShown": "2025-09-22",
+          "lastShown": "2025-10-10"
+        }
+      ],
+      "startUrl": "https://adstransparency.google.com/advertiser/AR06475486664209727489?authuser=0&platform=YOUTUBE&format=VIDEO&region=FR&start-date=2025-09-01&end-date=2025-10-11",
+      "variations": [
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Notre app est toujours dans votre poche. Nos experts-comptables vous répondent 5j sur 7.",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Automatisez et simplifiez la comptabilité de votre entreprise avec Dougs, expert-comptable",
+          "headline": "Gérez votre PME en temps réel",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        },
+        {
+          "clickUrl": "https://www.dougs.fr/expert-comptable-pme/",
+          "description": "Pilotez votre PME avec une vision claire et des conseils concrets",
+          "headline": "Votre compta en 28 min par mois",
+          "videoUrl": "https://www.youtube.com/watch?v=PMiiXLXo4Kw"
+        }
+      ]
+    }
+  ]

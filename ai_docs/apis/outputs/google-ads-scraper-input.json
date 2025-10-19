@@ -1,0 +1,15 @@
+{
+  "ocr": false,
+  "resultsLimit": 10,
+  "shouldDownloadAssets": true,
+  "shouldDownloadPreviews": true,
+  "startUrls": [
+    {
+      "url": "https://adstransparency.google.com/advertiser/AR16735076323512287233?authuser=0&region=US"
+    }
+  ],
+  "proxyConfiguration": {
+    "apifyProxyGroups": [],
+    "useApifyProxy": true
+  }
+}
